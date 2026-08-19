@@ -1,0 +1,18 @@
+Enterprise Document Intelligence Demo Company
+Employee Handbook
+
+Paid Leave
+
+Full-time employees receive 20 paid leave days per calendar year. Employees must submit planned leave requests at least 7 days in advance. Up to 5 unused leave days may be carried into the following calendar year.
+
+Remote Work
+
+Employees may work remotely up to 3 days per week with manager approval. Remote employees must remain available during the team's core collaboration hours from 10:00 to 16:00 local time.
+
+Expenses
+
+Expense reports must be submitted within 30 days of the purchase. Manager approval is required for individual expenses above $500. Original receipts are required for expenses above $25.
+
+Information Security
+
+Employees must use multi-factor authentication for company systems. Suspected security incidents must be reported to the security team within one hour of discovery.

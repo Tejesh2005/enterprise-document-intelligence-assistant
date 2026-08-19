@@ -1,0 +1,18 @@
+Enterprise Document Intelligence Demo Company
+Data Retention Policy
+
+Financial Records
+
+Financial statements, invoices, and tax records must be retained for 7 years after the end of the relevant fiscal year.
+
+Customer Support Records
+
+Customer support tickets must be retained for 2 years after the ticket is closed. Tickets involved in an active legal matter must be preserved until the legal hold is released.
+
+Application Logs
+
+Production application logs are retained for 90 days. Security audit logs are retained for 1 year. Access to retained logs is restricted to authorized engineering and security personnel.
+
+Deletion
+
+Records that reach the end of their retention period must be securely deleted within 30 days unless a legal hold applies. The data owner is responsible for confirming deletion.

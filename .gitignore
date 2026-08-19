@@ -1,0 +1,18 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+
+# Runtime and user data
+server/data/
+server/uploads/
+
+# IDE files
+.idea/
+.vscode/
+*.swp

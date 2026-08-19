@@ -1,0 +1,18 @@
+Enterprise Document Intelligence Demo Company
+Incident Response Runbook
+
+Severity Levels
+
+A Severity 1 incident is a complete outage, confirmed data loss, or active security breach affecting customers. A Severity 2 incident is a major degradation with a workaround. A Severity 3 incident has limited customer impact.
+
+Response Targets
+
+Severity 1 incidents require acknowledgement within 10 minutes and an incident commander within 15 minutes. Severity 2 incidents require acknowledgement within 30 minutes. Severity 3 incidents are handled during normal business hours.
+
+Communication
+
+For Severity 1 incidents, the status page must be updated within 20 minutes of confirmation and every 30 minutes afterward. The incident commander owns internal coordination and customer communication.
+
+Post-Incident Review
+
+A written review is required within 5 business days for every Severity 1 or Severity 2 incident. Reviews must identify contributing factors, corrective actions, owners, and due dates.
